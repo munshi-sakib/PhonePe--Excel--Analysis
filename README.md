@@ -10,9 +10,9 @@ This project transforms raw transaction data into meaningful business insights t
 
 ## 📸 Dashboard Preview
 
-[![PhonePe UPI Transaction Dashboard]()]
+[![PhonePe UPI Transaction Dashboard](https://github.com/munshi-sakib/ScreenShort/blob/main/Screenshot%202026-11-30%20195354.png)]
 
-**[View Full Dashboard](https://drive.proton.me/urls/3N4SP15HJ4#ASGzXCfJ6JeB)**
+**[View Full Dashboard]()**
 
 ## 🎯 Key Performance Indicators
 
